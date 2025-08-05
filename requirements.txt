@@ -1,0 +1,3 @@
+# No external dependencies required - uses built-in tkinter
+# Python 3.x with tkinter (usually included by default)
+# Additional built-in modules used: json, uuid, os, subprocess, platform
